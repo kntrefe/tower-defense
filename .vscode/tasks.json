@@ -1,0 +1,24 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-g",
+        "${workspaceFolder}/src/main.cpp",
+        "-I${workspaceFolder}/include",
+        "-L${workspaceFolder}/lib",
+        "-lmingw32", "-lSDL3", "-lSDL3_image",
+        "-o",
+        "${workspaceFolder}/build/towerdefense.exe",
+        //"-mwindows" // baslangicta konsol ekrani acilmamasi icin, launch.json dosyasında da bir tane var -V1
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}

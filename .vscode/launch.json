@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch SDL3 App",
+      "type": "cppvsdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/towerdefense.exe",
+      "args": [],
+      "stopAtEntry": false,
+      //"cwd": "${workspaceFolder}/build",
+      "cwd": "${workspaceFolder}", // -> proje klasorlerindeki path'leri bulabilmek icin onemli
+      "environment": [],
+      //"console": "internalConsole"// Baslangicta konsol ekrani acilmamasi icin tasks.json dosyasında da var -V1
+      "console": "externalTerminal"
+    }
+  ]
+}
